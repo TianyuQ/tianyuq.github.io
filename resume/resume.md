@@ -41,6 +41,11 @@ Minor in Data Science
 
 ### Game-Theoretic Planning for Multi-Robot Systems
 
+#### [Multi-Robot Coordination via Stochastic Dynamic Games with Strategic Decentralized Sparse Estimation](https://arxiv.org/abs/2611.36620)
+
+**Tianyu Qiu**, F. Fotiadis, U. Topcu, and D. Fridovich-Keil.  
+*IEEE Transactions on Robotics (T-RO), under review.*
+
 #### [Linear-Quadratic Gaussian Games with Distributed Sparse Estimation](https://arxiv.org/abs/2603.17202)
 
 **Tianyu Qiu**, F. Fotiadis, X. Liu, C. Ellis, J. Milzman, W. Suttle, U. Topcu, and D. Fridovich-Keil.  
@@ -71,7 +76,7 @@ H. Khan, D. H. Lee, J. Li, **Tianyu Qiu**, C. Ellis, J. Milzman, W. Suttle, and 
 #### [Inner Product Regularization for Imitation Learning](https://arxiv.org/abs/2611.17159)
 
 B. A. Christie, **Tianyu Qiu**, A. H. Choi, D. Fridovich-Keil, and D. P. Losey.  
-*The International Journal of Robotics Research (IJRR), under submission.*
+*The International Journal of Robotics Research (IJRR), under review.*
 
 #### [Dense Dynamics-Aware Reward Synthesis: Integrating Prior Experience with Demonstrations](https://arxiv.org/abs/2412.01114)
 
