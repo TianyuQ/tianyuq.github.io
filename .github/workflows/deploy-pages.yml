@@ -30,7 +30,17 @@ jobs:
       HUGO_CACHEDIR: /tmp/hugo_cache_runner/
     steps:
       - name: Install Dart Sass
-        run: sudo snap install dart-sass
+        working-directory: ${{ runner.temp }}
+        env:
+          SASS_VERSION: '1.89.2'
+        run: |
+          curl --fail --location --retry 2 --connect-timeout 10 --max-time 60 \
+            "https://github.com/sass/dart-sass/releases/download/${SASS_VERSION}/dart-sass-${SASS_VERSION}-linux-x64.tar.gz" \
+            --output dart-sass.tar.gz
+          echo "597188ea27a726b94a3b669e617c666dd0b8665c62c70bfab64dacf862dd4b0d  dart-sass.tar.gz" | sha256sum --check
+          tar -xzf dart-sass.tar.gz
+          ./dart-sass/sass --version
+          echo "${RUNNER_TEMP}/dart-sass" >> "$GITHUB_PATH"
 
       - name: Checkout
         uses: actions/checkout@v5
