@@ -1,4 +1,5 @@
 ---
+external_link: 'https://ieeexplore.ieee.org/document/9828010'
 research_area: 'Game-Theoretic Planning for Multi-Robot Systems'
 title: 'Nash Pursuit Strategy for Nonzero-Sum MPC Game via Inverse Optimal Control'
 

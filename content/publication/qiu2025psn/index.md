@@ -1,4 +1,5 @@
 ---
+external_link: 'https://arxiv.org/abs/2505.00213'
 research_area: 'Game-Theoretic Planning for Multi-Robot Systems'
 title: 'PSN Game: A Player Selection Network for Scalable Game-Theoretic Prediction and Planning'
 authors:

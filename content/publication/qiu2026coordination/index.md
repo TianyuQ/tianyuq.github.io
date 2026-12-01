@@ -1,4 +1,5 @@
 ---
+external_link: 'https://arxiv.org/abs/2611.36620'
 research_area: 'Game-Theoretic Planning for Multi-Robot Systems'
 title: 'Multi-Robot Coordination via Stochastic Dynamic Games with Strategic Decentralized Sparse Estimation'
 authors:

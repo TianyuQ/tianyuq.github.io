@@ -1,4 +1,5 @@
 ---
+external_link: 'https://arxiv.org/abs/2602.01568'
 research_area: 'Game-Theoretic Planning for Multi-Robot Systems'
 title: 'Efficiently Solving Mixed-Hierarchy Games with Quasi-Policy Approximations'
 authors:

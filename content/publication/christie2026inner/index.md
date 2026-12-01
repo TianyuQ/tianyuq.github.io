@@ -1,4 +1,5 @@
 ---
+external_link: 'https://arxiv.org/abs/2611.17159'
 research_area: 'Robot Learning'
 title: 'Inner Product Regularization for Imitation Learning'
 authors:

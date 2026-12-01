@@ -1,4 +1,5 @@
 ---
+external_link: 'https://arxiv.org/abs/2303.09744'
 research_area: 'Game-Theoretic Planning for Multi-Robot Systems'
 title: 'Inferring Occluded Agent Behavior in Dynamic Games from Noise Corrupted Observations'
 authors:

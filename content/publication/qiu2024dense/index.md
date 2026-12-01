@@ -1,4 +1,5 @@
 ---
+external_link: 'https://arxiv.org/abs/2412.01114'
 research_area: 'Robot Learning'
 title: 'Dense Dynamics-Aware Reward Synthesis: Integrating Prior Experience with Demonstrations'
 authors:
