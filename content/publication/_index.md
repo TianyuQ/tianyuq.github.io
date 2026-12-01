@@ -1,6 +1,11 @@
 ---
 title: Publications
 cms_exclude: true
+cascade:
+  - _target:
+      kind: page
+    _build:
+      render: link
 
 # View.
 #   1 = List
